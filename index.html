@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SuperTetris</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <div id="sidebar-left">
+      <div class="panel">
+        <h3>СЛЕДУЮЩИЙ</h3>
+        <canvas id="nextCanvas" width="120" height="120"></canvas>
+      </div>
+      <div class="panel">
+        <h3>СЧЁТ</h3>
+        <div id="score">0</div>
+        <h3>УРОВЕНЬ</h3>
+        <div id="level">1</div>
+        <h3>ЛИНИИ</h3>
+        <div id="lines">0</div>
+      </div>
+      <div class="panel">
+        <h3>ГРАВИТАЦИЯ</h3>
+        <div id="gravity-dir">&#x2B07; Вниз</div>
+        <small>[ G ] сменить</small>
+      </div>
+    </div>
+
+    <div id="game-area">
+      <canvas id="gameCanvas" width="300" height="600"></canvas>
+      <div id="overlay" class="hidden">
+        <div id="overlay-text"></div>
+        <button id="overlay-btn">НАЧАТЬ</button>
+      </div>
+    </div>
+
+    <div id="sidebar-right">
+      <div class="panel">
+        <h3>РЕЖИМЫ</h3>
+        <button class="mode-btn" id="btn-chaos" title="Случайные взрывы блоков">
+          💥 Хаос
+        </button>
+        <button class="mode-btn" id="btn-mirror" title="Зеркальное отражение поля">
+          🪞 Зеркало
+        </button>
+        <button class="mode-btn" id="btn-dark" title="Тёмный режим — только контуры">
+          🌑 Мрак
+        </button>
+      </div>
+      <div class="panel">
+        <h3>УПРАВЛЕНИЕ</h3>
+        <small>
+          ← → — движение<br>
+          ↑ — поворот<br>
+          ↓ — быстро вниз<br>
+          Пробел — сброс<br>
+          G — гравитация<br>
+          C — хранилище<br>
+        </small>
+      </div>
+      <div class="panel">
+        <h3>ХРАНИЛИЩЕ</h3>
+        <canvas id="holdCanvas" width="120" height="120"></canvas>
+      </div>
+      <div id="combo-display" class="hidden">
+        <span id="combo-text"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="tetris.js"></script>
+</body>
+</html>
